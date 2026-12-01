@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oficina Aprender</string>
+    <string name="acesse_sua_conta">Acesse sua conta</string>
+    <string name="login_subtitulo">Entre para acompanhar sua rotina e seu progresso.</string>
+    <string name="email">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="confirmar_senha">Confirmar senha</string>
+    <string name="entrar">Entrar</string>
+    <string name="cadastre_se">Não tem uma conta? Cadastre-se</string>
+    <string name="voltar">Voltar</string>
+    <string name="continuar">Continuar</string>
+    <string name="salvar">Salvar</string>
+    <string name="editar">Editar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="ok">OK</string>
+    <string name="sim">Sim</string>
+    <string name="nao">Não</string>
+    <string name="sair">Sair</string>
+    <string name="usuario">Usuário</string>
+    <string name="nao_informado">não informado</string>
+
+    <string name="cadastro_titulo">Cadastro</string>
+    <string name="cadastro_instrucao">Informe o código recebido para continuar.</string>
+    <string name="codigo_usuario">Código do usuário</string>
+    <string name="codigo_acesso">Código de acesso</string>
+    <string name="confirmar_informacoes">Suas informações estão corretas?</string>
+    <string name="confirmar_subtitulo">Confira os dados antes de seguir para a criação da senha.</string>
+    <string name="dados_usuario_placeholder">Código informado</string>
+    <string name="codigo_informado">Código informado: %1$s</string>
+    <string name="confirmacao_observacao">Continue se este for o cadastro de quem você acompanha ou o seu próprio cadastro. Se for de outra pessoa, volte e avise o profissional.</string>
+    <string name="corrigir_informacoes">Corrigir informações</string>
+    <string name="corrigir_subtitulo">Ajuste o nome ou o e-mail. Informe o CPF apenas se quiser atualizá-lo. Depois de criar a senha, confirme as correções em Salvar.</string>
+    <string name="nome">Nome</string>
+    <string name="cpf">CPF</string>
+    <string name="crie_uma_senha">Crie uma senha</string>
+    <string name="senha_requisitos">Use pelo menos 8 caracteres e confirme a senha abaixo.</string>
+    <string name="criar_senha">Criar senha</string>
+
+    <string name="erro_email_invalido">Informe um e-mail válido.</string>
+    <string name="erro_senha_obrigatoria">Informe a senha.</string>
+    <string name="erro_senha_minimo">A senha deve ter pelo menos 8 caracteres.</string>
+    <string name="erro_senhas_diferentes">As senhas não são iguais.</string>
+    <string name="erro_codigo_obrigatorio">Informe o código do usuário.</string>
+    <string name="erro_nome_invalido">Informe um nome válido.</string>
+    <string name="erro_cpf_invalido">Informe um CPF válido.</string>
+    <string name="login_local_aviso">Acesso em modo local de protótipo.</string>
+
+    <string name="ola_usuario">Olá, %1$s</string>
+    <string name="ola_usuario_padrao">Olá, usuário</string>
+    <string name="dashboard_subtitulo">Veja um resumo do seu acompanhamento.</string>
+    <string name="resumo_acompanhamento">Resumo do acompanhamento</string>
+    <string name="acesso_rapido">Acesso rápido</string>
+    <string name="configuracoes">Configurações</string>
+    <string name="configuracoes_subtitulo">Ajuste a aparência e os dados da sua conta.</string>
+    <string name="progresso">Progresso</string>
+    <string name="progresso_subtitulo">Acompanhe sua evolução por área.</string>
+    <string name="progresso_inicial">Progresso: 0/0</string>
+    <string name="resumo_metas">%1$d de %2$d concluídas (%3$d%%)</string>
+    <string name="ver_mais">Ver mais</string>
+    <string name="ver_menos">Ver menos</string>
+    <string name="acompanhar_equipe">Acompanhar equipe</string>
+    <string name="equipe_subtitulo">Veja os profissionais vinculados ao seu acompanhamento.</string>
+    <string name="ver_apontamentos">Ver apontamentos</string>
+    <string name="apontamentos">Apontamentos</string>
+    <string name="apontamentos_subtitulo">Registre e consulte observações importantes.</string>
+
+    <string name="mudar_tamanho_fontes">Tamanho das fontes</string>
+    <string name="mudar_tema">Alternar tema claro/escuro</string>
+    <string name="ver_informacoes_usuario">Informações do usuário</string>
+    <string name="sair_do_perfil">Sair do perfil</string>
+    <string name="confirmar_saida">Deseja realmente sair deste perfil?</string>
+    <string name="tamanho_da_fonte">Tamanho da fonte</string>
+    <string name="fonte_pequena">Pequena</string>
+    <string name="fonte_padrao">Padrão</string>
+    <string name="fonte_grande">Grande</string>
+
+    <string name="selecionar_area">Selecionar área</string>
+    <string name="area_nao_selecionada">Nenhuma área selecionada</string>
+    <string name="progresso_descricao_resumida">Selecione uma área para acompanhar o progresso.</string>
+    <string name="progresso_descricao_expandida">Os dados detalhados de progresso serão carregados do backend quando a integração com a API estiver conectada.</string>
+    <string-array name="areas_progresso">
+        <item>Comunicação</item>
+        <item>Aprendizagem</item>
+        <item>Autonomia</item>
+        <item>Socialização</item>
+    </string-array>
+
+    <string name="profissional_1">Profissional 1 · Ocupação</string>
+    <string name="profissional_2">Profissional 2 · Ocupação</string>
+    <string name="profissional_equipe">Profissional da equipe</string>
+    <string name="dados_equipe_api_pendente">Os dados detalhados deste profissional serão carregados pela API.</string>
+
+    <string name="apontamento_placeholder">Toque em + para registrar um apontamento.</string>
+    <string name="adicionar_apontamento">Adicionar apontamento</string>
+    <string name="apontamento_rotulo">APONTAMENTO</string>
+
+    <string name="informacoes_usuario">Informações do usuário</string>
+    <string name="usuario_subtitulo">Confira ou altere seus dados pessoais.</string>
+    <string name="data_nascimento">Data de nascimento</string>
+    <string name="celular">Celular</string>
+    <string name="logo_descricao">Logo Oficina Aprender</string>
+</resources>
